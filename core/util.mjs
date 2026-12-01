@@ -51,3 +51,22 @@ export function csv(rows) {
 }
 
 export const today = (d = new Date()) => d.toISOString().slice(0, 10);
+
+// The app's public store pages, or null for a store it isn't live on yet: a post must never link to a page that 404s.
+// app.json: "stores": { "play": "<package>", "playLive": true, "appStore": "<numeric Apple id>" }.
+export function storeLinks(config = {}) {
+  const s = config.stores || {};
+  return {
+    android: s.play && s.playLive !== false ? `https://play.google.com/store/apps/details?id=${s.play}` : null,
+    ios: s.appStore ? `https://apps.apple.com/app/id${String(s.appStore).replace(/^id/, "")}` : null,
+  };
+}
+
+// Where a video's QR code goes: the reel's own end address, tagged so each video's scans show up on their own.
+export function qrLink(site, campaign) {
+  const url = new URL(/^https?:\/\//.test(site) ? site : "https://" + site);
+  url.searchParams.set("utm_source", "qr");
+  url.searchParams.set("utm_medium", "video");
+  if (campaign) url.searchParams.set("utm_campaign", campaign);
+  return url.toString();
+}

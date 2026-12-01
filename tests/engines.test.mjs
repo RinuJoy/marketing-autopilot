@@ -188,3 +188,27 @@ test("the report compares this week's Google search with the week before and lis
   assert.match(text, /- \/sitemap\.xml: 646 pages sent, last read 2026-10-25/);
   assert.match(text, /Ask Google to index 1 page .*: \/baby\/uk/);
 });
+
+test("store links: both stores when live, none when not, QR link tagged per video", async () => {
+  const { storeLinks, qrLink } = await import("../core/util.mjs");
+  assert.deepEqual(storeLinks({ stores: { play: "app.x", playLive: true, appStore: "id123" } }),
+    { android: "https://play.google.com/store/apps/details?id=app.x", ios: "https://apps.apple.com/app/id123" });
+  assert.deepEqual(storeLinks({ stores: { play: "app.x", playLive: false, appStore: null } }), { android: null, ios: null });
+  const q = new URL(qrLink("x.test/doc/a", "uk-story"));
+  assert.equal(q.searchParams.get("utm_source"), "qr");
+  assert.equal(q.searchParams.get("utm_medium"), "video");
+  assert.equal(q.searchParams.get("utm_campaign"), "uk-story");
+});
+
+test("Picproved YouTube and Facebook posts carry both store links", async () => {
+  const { render } = await import("../engines/post-bank.mjs");
+  const { readFileSync } = await import("node:fs");
+  const app = JSON.parse(readFileSync(new URL("../apps/picproved/app.json", import.meta.url)));
+  const it = { id: "a", url: "https://picproved.com/doc/a", title: "T", summary: "S", facts: ["f1"], sources: [{ url: "https://gov.test" }], countryName: "UK" };
+  for (const id of ["youtube", "facebook"]) {
+    const ch = app.channels.find(c => c.id === id);
+    const { text } = render(app, ch, it, "t");
+    assert.match(text, /apps\.apple\.com\/app\/id6841107163/);
+    assert.match(text, /play\.google\.com\/store\/apps\/details\?id=app\.picproved/);
+  }
+});
