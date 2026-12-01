@@ -277,7 +277,7 @@ export function stageHTML(scenes, { theme = "navy", assets, site }) {
   .end .logo svg { width: 230px; height: 230px; filter: drop-shadow(0 16px 30px rgba(0,0,0,.35)); }
   .end .site { margin-top: 44px; font-size: 84px; }
   .stores { margin-top: 40px; display: flex; gap: 28px; align-items: center; justify-content: center; }
-  .stores img.apple { height: 104px; } .stores img.play { height: 124px; margin: -16px -14px; }
+  .stores img { height: 108px; }
   .qr { margin-top: 50px; width: 300px; padding: 18px 18px 10px; background: #fff; border-radius: 28px; }
   .qr div { width: 264px; height: 264px; } .qr span { display: block; color: #0b3a26; font-size: 30px; font-weight: 700; }
   .film { position: absolute; top: 0; bottom: 0; left: -90px; right: -90px; overflow: hidden; background: #000; }
