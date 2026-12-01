@@ -4,7 +4,7 @@ title: Baby born in the UK? The step before the Indian passport
 description: Indian parents in the UK: before your baby's Indian passport, register the birth at the High Commission of India within a year. That photo is a 35 x 35 mm square on a light background that isn't white. Then apply for the passport through VFS, where the upload is 630 x 810 pixels on white.
 description: HCI London: https://www.hcilondon.gov.in/page/children-eligible/
 description: Make both photos: picproved.com/newborn-passport
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: newbornpassport, IndiansInUK, BritishIndian, NRI, IndianPassport, newmum
 end: picproved.com/newborn-passport
 endSub: Both photos, made at home

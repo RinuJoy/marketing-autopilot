@@ -3,7 +3,7 @@ title: Edited the background on your UK passport photo? Why it gets delayed
 description: GOV.UK says a UK passport photo must be unaltered by computer software, taken against a plain light-coloured background, in clear contrast to you, with no shadows on your face or behind you. A real plain wall passes; a pasted-in background can fail the unaltered check. Fix the light, not the file.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: ukpassport, passportphoto, passportrenewal, ukpassportphoto, travelhacks
 end: picproved.com/doc/uk-passport-digital
 endSub: Background left alone, every rule checked

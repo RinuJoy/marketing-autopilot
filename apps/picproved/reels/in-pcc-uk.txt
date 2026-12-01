@@ -4,7 +4,7 @@ title: Canada said yes. Then it asked for an Indian PCC from the UK
 description: Indian citizens in the UK need a Police Clearance Certificate from the High Commission of India for Canada or Australia PR, Gulf jobs or a long-term visa. Apply on Global Passport Seva, upload the photo (the Indian passport rules: 630 x 810 pixels, white background, no glasses, under 250 KB), then hand in at VFS Global. If VFS asks for prints, one 6 x 4 print holds eight 35 x 45 mm photos.
 description: Official: https://www.passportindia.gov.in (Global Passport Seva for Indian missions abroad)
 description: Make yours: picproved.com/doc/in-pcc-uk
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: IndianPCC, PoliceClearance, IndiansInUK, CanadaPR, AustraliaPR, NRI
 end: picproved.com/doc/in-pcc-uk
 endSub: Every PCC photo rule checked

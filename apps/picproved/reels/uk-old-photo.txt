@@ -3,7 +3,7 @@ title: She used last year's photo for her UK passport. Here's why it got held up
 description: A new UK passport needs a new photo, even if you look exactly the same, and GOV.UK says it must have been taken in the last month. Online, it needs at least 600 x 750 pixels and between 50 KB and 10 MB. Get these wrong and your application is delayed.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage: Kateryna Hnidash on Pexels.
 tags: ukpassport, passportrenewal, passportphoto, ukpassportphoto, travelhacks
 end: picproved.com

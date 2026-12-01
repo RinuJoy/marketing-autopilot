@@ -4,7 +4,7 @@ title: White top, white background: why this Indian passport photo failed
 description: Indian passport photos sit on a pure white background, so a white kurta or shirt melts into it. Wear a dark or coloured top. The rest of the ICAO rules: glasses off, face 80 to 85% of the frame, and the upload exactly 630 x 810 pixels, a JPEG under 250 KB. The portal allows 12 attempts, so check it first.
 description: VFS UK: https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/
 description: Make yours: picproved.com/nri-passport/gb
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: IndianPassport, IndiansInUK, passportrenewal, VFS, NRI, BritishIndian
 end: picproved.com/nri-passport/gb
 endSub: Checked before you upload

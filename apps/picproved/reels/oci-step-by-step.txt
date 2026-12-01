@@ -18,7 +18,7 @@ description: Prints follow your Indian mission: two 2 x 2 inch prints for VFS UK
 description: OCI portal FAQ: https://ociservices.gov.in/onlineOCI/faq
 description: Make the photo and signature files: https://picproved.com/doc/in-oci
 description: Full OCI pack (UK, US, Canada, UAE): https://picproved.com/oci-pack
-description: Free while we launch, then £5.99 or US$7.99.
+description: £5.99 or US$7.99 per person, paid once.
 tags: OCI, OCIcard, OCIphoto, OCIsignature, NRI, IndianDiaspora
 end: picproved.com
 endSub: OCI photo and signature, checked at home

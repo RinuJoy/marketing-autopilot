@@ -3,7 +3,7 @@ title: Renewing your UK passport by post? The printed photo rules
 description: On the paper form you need 2 identical printed photos, 45 mm high by 35 mm wide, not cut down from a bigger picture. Your head, crown to chin, must be 29 to 34 mm. Plain cream or light grey background, plain white photo paper with no border, and send them loose, not attached to the form.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Make prints that fit: picproved.com/doc/uk-passport-print
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: ukpassport, passportrenewal, passportphoto, over60s, ukpassportphoto
 end: picproved.com
 endSub: Print-ready, checked against GOV.UK

@@ -6,7 +6,7 @@ description: Yes to both, for a UK passport. GOV.UK's photo rules don't ban make
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Make-up: picproved.com/how-to/makeup-passport-photo
 description: Earrings: picproved.com/how-to/earrings-passport-photo
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: ukpassport, passportphoto, makeup, grwm, earrings, passportmakeup
 end: picproved.com/how-to/makeup-passport-photo
 endSub: Make-up yes, filters no

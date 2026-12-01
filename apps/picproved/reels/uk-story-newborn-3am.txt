@@ -5,7 +5,7 @@ title: 41 tries at 3am: what a UK baby passport photo really needs
 description: A story, not a real family. GOV.UK says a baby under one can have their eyes closed, and under-sixes don't have to look at the camera. Lie them on a plain light sheet and take it from above, with no hands, toys or dummies in the photo.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check your baby's photo: picproved.com/doc/uk-passport-baby
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, babypassport, newborn, passportphoto, newparents
 end: picproved.com/doc/uk-passport-baby

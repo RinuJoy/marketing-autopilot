@@ -5,7 +5,7 @@ title: Indian passport photo from the UK: why "face too small" fails
 description: Since 1 September 2025 Indian missions accept only ICAO photos: white background, no glasses, and the face filling 80 to 85% of the frame. A photo taken from across the room shrinks the face. The upload must be exactly 630 x 810 pixels, a JPEG under 250 KB, and the portal allows 12 attempts, so check it first.
 description: VFS UK: https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/
 description: Make yours: picproved.com/nri-passport/gb
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: IndianPassport, IndiansInUK, passportrenewal, PassportSeva, VFS, NRI
 end: picproved.com/nri-passport/gb

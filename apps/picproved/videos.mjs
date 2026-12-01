@@ -151,7 +151,7 @@ const tags = { in: ["IndiansInUK", "BritishIndian", "NRI"], uk: ["ukpassport", "
 export const videos = [
   {
     id: "uk-in-oci", voice: "en-IN-Chirp3-HD-Aoede", title: "OCI application from the UK: photo, signature and prints",
-    description: `OCI from the UK: a square upload under 200 KB on a light (not bright white) background, two 2×2 inch prints for VFS UK, and a wide signature file.\nVFS UK OCI checklist: https://www.vfsglobal.com/one-pager/india/uk/oci/english/pdf/OCI_Checklist_2025_October.pdf\nMake yours: picproved.com/oci-pack\nFree while we launch, £5.99 after.`,
+    description: `OCI from the UK: a square upload under 200 KB on a light (not bright white) background, two 2×2 inch prints for VFS UK, and a wide signature file.\nVFS UK OCI checklist: https://www.vfsglobal.com/one-pager/india/uk/oci/english/pdf/OCI_Checklist_2025_October.pdf\nMake yours: picproved.com/oci-pack\n£5.99 per person, paid once.`,
     tags: ["OCI", "OCIcard", ...tags.in],
     scenes: [
       { clip: "clip-1-airport", secs: 4, say: "Getting OCI for the kids before India this winter? Your UK passport photo won't work.", title: "Your UK passport photo won't work for OCI", sub: "Flying to India this winter?" },
@@ -164,7 +164,7 @@ export const videos = [
   },
   {
     id: "uk-in-passport", voice: "en-IN-Chirp3-HD-Charon", title: "Indian passport renewal in the UK: the 630×810 photo rule",
-    description: `Indian passport renewal from the UK: upload exactly 630×810 px JPEG under 250 KB, white background, no glasses; two matching prints for VFS (ask VFS for the size).\nVFS UK: https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/\nMake yours: picproved.com/nri-passport/gb\nFree while we launch, £5.99 after.`,
+    description: `Indian passport renewal from the UK: upload exactly 630×810 px JPEG under 250 KB, white background, no glasses; two matching prints for VFS (ask VFS for the size).\nVFS UK: https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/\nMake yours: picproved.com/nri-passport/gb\n£5.99 per person, paid once.`,
     tags: ["IndianPassport", "VFS", "passportrenewal", ...tags.in],
     scenes: [
       { clip: "clip-2-passport-hands", clipFrom: 2.5, secs: 4, say: "Renewing your Indian passport in the UK, and the photo won't upload?", title: "Indian passport photo upload failing?", sub: "Renewing in the UK?" },
@@ -177,7 +177,7 @@ export const videos = [
   },
   {
     id: "uk-in-newborn", voice: "en-IN-Chirp3-HD-Kore", title: "Baby born in the UK? The two photos for an Indian passport",
-    description: `Indian passport for a baby born in the UK: register the birth at the High Commission within a year (35×35 mm square, light non-white background, £19), then the passport through VFS (ICAO photo on white).\nHCI London: https://www.hcilondon.gov.in/page/children-eligible/\nMake both photos: picproved.com/newborn-passport\nFree while we launch, £5.99 after.`,
+    description: `Indian passport for a baby born in the UK: register the birth at the High Commission within a year (35×35 mm square, light non-white background, £19), then the passport through VFS (ICAO photo on white).\nHCI London: https://www.hcilondon.gov.in/page/children-eligible/\nMake both photos: picproved.com/newborn-passport\n£5.99 per person, paid once.`,
     tags: ["newbornpassport", "newmum", "newdad", ...tags.in],
     scenes: [
       { secs: 4.5, say: "Baby born in the UK? An Indian passport needs two different photos.", title: "Baby born in the UK?", sub: "An Indian passport needs two different photos" },
@@ -189,7 +189,7 @@ export const videos = [
   },
   {
     id: "uk-in-family", voice: "en-IN-Chirp3-HD-Puck", title: "One India trip, three different photos",
-    description: `The three photo rules a British-Indian family meets: UK passport 35×45 mm cream or grey, OCI square on a light background, Indian passport white at 630×810 px.\nSources on each page: picproved.com/living/indians-in-uk\nFree while we launch, £5.99 after.`,
+    description: `The three photo rules a British-Indian family meets: UK passport 35×45 mm cream or grey, OCI square on a light background, Indian passport white at 630×810 px.\nSources on each page: picproved.com/living/indians-in-uk\n£5.99 per person, paid once.`,
     tags: ["OCI", "IndianPassport", ...tags.in, "ukpassport"],
     scenes: [
       { clip: "clip-1-airport", clipFrom: 1.5, secs: 4, say: "Flying to India from the UK? One trip, three different photos.", title: "One India trip, three different photos" },
@@ -201,7 +201,7 @@ export const videos = [
   },
   {
     id: "uk-in-apostille", voice: "en-IN-Chirp3-HD-Leda", title: "The OCI mistake that isn't the photo",
-    description: `VFS UK OCI checklist (Oct 2025): certificates issued outside India need a paper apostille (no e-apostille), and ages 12 to 70 give biometrics.\nhttps://www.vfsglobal.com/one-pager/india/uk/oci/english/pdf/OCI_Checklist_2025_October.pdf\nOCI pack: picproved.com/oci-pack\nFree while we launch, £5.99 after.`,
+    description: `VFS UK OCI checklist (Oct 2025): certificates issued outside India need a paper apostille (no e-apostille), and ages 12 to 70 give biometrics.\nhttps://www.vfsglobal.com/one-pager/india/uk/oci/english/pdf/OCI_Checklist_2025_October.pdf\nOCI pack: picproved.com/oci-pack\n£5.99 per person, paid once.`,
     tags: ["OCI", "apostille", ...tags.in],
     scenes: [
       { secs: 4, say: "Applying for OCI in the UK? This mistake isn't the photo.", theme: "dark", title: "The OCI mistake that isn't the photo" },
@@ -213,7 +213,7 @@ export const videos = [
   },
   {
     id: "uk-pp-home", title: "How to take a passport photo at home (UK rules)",
-    description: `UK online passport photo rules and how to take it at home.\nOfficial rules: https://www.gov.uk/photos-for-passports\nCheck it before you upload: picproved.com/doc/uk-passport-digital\nFree while we launch, £5.99 after.`,
+    description: `UK online passport photo rules and how to take it at home.\nOfficial rules: https://www.gov.uk/photos-for-passports\nCheck it before you upload: picproved.com/doc/uk-passport-digital\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "moneysavinguk"],
     scenes: [
       { secs: 4.5, say: "Renewing your UK passport online? Don't pay for a photo. Take it at home.", title: "Don't pay for a UK passport photo", sub: "Renewing online? Take it at home." },
@@ -225,7 +225,7 @@ export const videos = [
   },
   {
     id: "uk-pp-rejected", title: "5 reasons passport photos get rejected",
-    description: `The five most common passport photo mistakes and how to fix each one at home.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours: picproved.com\nFree while we launch, £5.99 after.`,
+    description: `The five most common passport photo mistakes and how to fix each one at home.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours: picproved.com\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "travelhacks"],
     scenes: [
       { secs: 4, say: "Passport photo rejected? It's usually one of these five.", theme: "dark", title: "5 reasons passport photos get rejected" },
@@ -239,7 +239,7 @@ export const videos = [
   },
   {
     id: "uk-pp-print-sheet", title: "How to print passport size photos: 8 on one 6×4",
-    description: `How to print passport size photos at home: save a 6×4 sheet with 8 UK passport photos and cut marks, and print it at any photo kiosk.\npicproved.com/print-sheet\nFree while we launch, £5.99 after.`,
+    description: `How to print passport size photos at home: save a 6×4 sheet with 8 UK passport photos and cut marks, and print it at any photo kiosk.\npicproved.com/print-sheet\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "moneysaving", "lifehack"],
     scenes: [
       { secs: 4.5, say: "Print your own passport photos on one 6 by 4.", title: "Print your own passport photos", sub: "One 6×4 print at any photo kiosk" },
@@ -250,7 +250,7 @@ export const videos = [
   },
   {
     id: "pass-dark", title: "Will this photo pass? Taken in a dim room",
-    description: `Will this UK passport photo pass? Face too dark. Light in front of you. Face a window in daylight. No flash.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\nFree while we launch, £5.99 after.`,
+    description: `Will this UK passport photo pass? Face too dark. Light in front of you. Face a window in daylight. No flash.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "passportrejected"],
     scenes: [
       { secs: 3.5, say: "Will this photo pass? A UK passport photo, taken at home.", theme: "dark", title: "Will this photo pass?", sub: "UK passport, taken at home" },
@@ -262,7 +262,7 @@ export const videos = [
   },
   {
     id: "pass-blur", title: "Will this photo pass? Phone moved a little",
-    description: `Will this UK passport photo pass? Photo looks blurry. Hold the phone still. More light, and tap your face to focus.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\nFree while we launch, £5.99 after.`,
+    description: `Will this UK passport photo pass? Photo looks blurry. Hold the phone still. More light, and tap your face to focus.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "passportrejected"],
     scenes: [
       { secs: 3.5, say: "Will this photo pass? A UK passport photo, taken at home.", theme: "dark", title: "Will this photo pass?", sub: "UK passport, taken at home" },
@@ -274,7 +274,7 @@ export const videos = [
   },
   {
     id: "pass-tilt", title: "Will this photo pass? Head tilted to one side",
-    description: `Will this UK passport photo pass? Big tilt. Head straight, chin level. Look straight at the camera.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\nFree while we launch, £5.99 after.`,
+    description: `Will this UK passport photo pass? Big tilt. Head straight, chin level. Look straight at the camera.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "passportrejected"],
     scenes: [
       { secs: 3.5, say: "Will this photo pass? A UK passport photo, taken at home.", theme: "dark", title: "Will this photo pass?", sub: "UK passport, taken at home" },
@@ -286,7 +286,7 @@ export const videos = [
   },
   {
     id: "pass-smile", title: "Will this photo pass? A friendly smile",
-    description: `Will this UK passport photo pass? Expression not neutral. Mouth closed, no smile. Babies and children under 6 are let off.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\nFree while we launch, £5.99 after.`,
+    description: `Will this UK passport photo pass? Expression not neutral. Mouth closed, no smile. Babies and children under 6 are let off.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "passportrejected"],
     scenes: [
       { secs: 3.5, say: "Will this photo pass? A UK passport photo, taken at home.", theme: "dark", title: "Will this photo pass?", sub: "UK passport, taken at home" },
@@ -297,7 +297,7 @@ export const videos = [
   },
   {
     id: "pass-glasses", title: "Will this photo pass? Wearing glasses",
-    description: `Will this UK passport photo pass? Possible glasses. Take them off. Unless you have a medical reason.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\nFree while we launch, £5.99 after.`,
+    description: `Will this UK passport photo pass? Possible glasses. Take them off. Unless you have a medical reason.\nUK rules: https://www.gov.uk/photos-for-passports\nCheck yours before you upload: picproved.com/doc/uk-passport-digital\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "passportrejected"],
     scenes: [
       { secs: 3.5, say: "Will this photo pass? A UK passport photo, taken at home.", theme: "dark", title: "Will this photo pass?", sub: "UK passport, taken at home" },
@@ -308,7 +308,7 @@ export const videos = [
   },
   {
     id: "uk-pp-price", title: "Passport photo price: booth or phone?",
-    description: `Photo booths and shops often charge £10 to £15 for passport photos. Picproved is £5.99 for one person in every size the document needs, with a print sheet, checked before you pay.\nCheck the current price: picproved.com/pricing\nFree while we launch, £5.99 after.`,
+    description: `Photo booths and shops often charge £10 to £15 for passport photos. Picproved is £5.99 for one person in every size the document needs, with a print sheet, checked before you pay.\nCheck the current price: picproved.com/pricing\n£5.99 per person, paid once.`,
     tags: [...tags.uk, "moneysavinguk"],
     scenes: [
       { secs: 4, say: "Passport photos can cost 10 to 15 pounds at a booth or shop.", theme: "dark", title: "Passport photos: £10 to £15 at a booth or shop" },

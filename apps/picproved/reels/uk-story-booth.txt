@@ -5,7 +5,7 @@ title: £8 in the photo booth and a shadow behind her head: check it first
 description: A story, not a real person. Whatever you use, GOV.UK wants no shadows on your face or on the wall behind you. Applying online? Someone else can take it on a phone, against a plain light wall, facing a window. Don't crop it: GOV.UK does that for you.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, passportphoto, photobooth, ukpassportphoto, passportrenewal
 end: picproved.com/doc/uk-passport-digital

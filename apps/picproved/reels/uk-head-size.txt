@@ -4,7 +4,7 @@ title: UK passport photo: the head size that gets it sent back
 description: GOV.UK says a printed passport photo is 35 x 45 mm with your head 29 to 34 mm from chin to crown, and it can't be cut down from a bigger photo. A head that's too small or too big can mean a delay. Online photos must be at least 600 x 750 pixels.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, passportphoto, passportrenewal, ukpassportphoto, 35x45
 end: picproved.com

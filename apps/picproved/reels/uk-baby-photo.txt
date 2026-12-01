@@ -3,7 +3,7 @@ title: Baby's first UK passport: the photo rules for under-ones
 description: The UK passport photo rules for babies, from GOV.UK: lie them on a plain light sheet and take it from above; under-ones can have their eyes closed; under-sixes don't have to look at the camera; no toys, dummies or visible hands. Online it needs at least 600 x 750 pixels.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check your baby's photo: picproved.com/doc/uk-passport-baby
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage: Sarah Chai and William Fortunato on Pexels.
 tags: ukpassport, babypassport, newbornpassport, newmum, newdad, passportphoto
 end: picproved.com

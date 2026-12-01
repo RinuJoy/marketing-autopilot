@@ -5,7 +5,7 @@ title: Renewing your UK passport? Don't book flights on the old number
 description: GOV.UK says don't book travel until you have a valid passport, because your new passport will not have the same number as your old one. And the photo for the renewal must have been taken in the last month: online, at least 600 x 750 pixels, 50 KB to 10 MB.
 description: GOV.UK: https://www.gov.uk/renew-adult-passport
 description: Check your photo first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, passportrenewal, christmastravel, traveltips, ukpassportphoto
 end: picproved.com

@@ -5,7 +5,7 @@ title: Photo rejected at 11pm, flight in the morning: the UK passport shadow rul
 description: A story, not a real person. Her UK passport photo bounced on the online form because of a shadow on her face and on the wall behind her. GOV.UK wants no shadows and a plain light background: stand a step in front of a plain wall and face a window. And GOV.UK says don't book travel until you have a valid passport.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, passportphoto, passportrenewal, ukpassportphoto, travel
 end: picproved.com/doc/uk-passport-digital

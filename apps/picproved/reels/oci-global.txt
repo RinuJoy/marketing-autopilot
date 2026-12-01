@@ -5,7 +5,7 @@ title: OCI photo requirements: the same in every country
 description: The OCI photo you upload follows one rule set wherever you apply from, the US, Canada, the UK or Australia: a square JPEG, 200 x 200 to 900 x 900 pixels, under 200 KB, on a plain light background that isn't bright white, with no border and your face about 80% of the photo. The signature is its own file, three times as wide as it is tall. Printed copies follow your local Indian mission's checklist, so check it before you print.
 description: OCI portal FAQ: https://ociservices.gov.in/onlineOCI/faq
 description: Check yours: picproved.com/doc/in-oci
-description: Free while we launch, then £5.99 or US$7.99.
+description: £5.99 or US$7.99 per person, paid once.
 tags: OCI, OCIcard, OCIphoto, NRI, IndianDiaspora
 end: picproved.com
 endSub: Square, light, under 200 KB

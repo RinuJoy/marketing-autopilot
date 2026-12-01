@@ -4,7 +4,7 @@ title: Indian passport renewal in the UK: why your photo won't upload
 description: Renewing your Indian passport from the UK? The photo upload must be exactly 630 x 810 pixels, a JPEG under 250 KB. Since 1 September 2025 it's ICAO style: plain white background, no glasses, face filling most of the frame. The portal allows 12 upload attempts, so check it first. Wear a dark top, and take two matching prints to VFS (ask VFS which size).
 description: VFS UK: https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/
 description: Make yours: picproved.com/nri-passport/gb
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage: Mikhail Nilov on Pexels.
 tags: IndianPassport, IndiansInUK, passportrenewal, VFS, NRI, BritishIndian
 end: picproved.com/nri-passport/gb

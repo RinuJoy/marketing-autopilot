@@ -4,7 +4,7 @@ title: The shadow behind her held up her UK passport photo
 description: GOV.UK says your passport photo must not have any shadows on your face or behind you, and must be taken against a plain light-coloured background in clear contrast to you. The fix: stand a step away from the wall and face a window in daylight.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, passportphoto, passportrenewal, ukpassportphoto, phonephotography
 end: picproved.com

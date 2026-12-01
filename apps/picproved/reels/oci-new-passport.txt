@@ -6,7 +6,7 @@ title: New passport? When to update your OCI card
 description: A 2026 change in OCI policy may ask cardholders to update their passport details on the OCI portal every time they get a new passport. VFS UK's page didn't mention it when we checked, so check the OCI portal after you renew. The OCI miscellaneous checklist: OCI card first and last page, the old passport with the U visa stamp, your new passport, a square photo and a signature file.
 description: OCI portal: https://ociservices.gov.in/onlineOCI/faq
 description: Checklist: picproved.com/oci-pack/misc
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: OCI, OCIcard, IndiansInUK, BritishIndian, NRI, passportrenewal
 end: picproved.com/oci-pack/misc
 endSub: The OCI update checklist, with photo and signature

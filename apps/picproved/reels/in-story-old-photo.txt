@@ -5,7 +5,7 @@ title: His Indian passport photo is from 2014. The rules changed in 2025
 description: A story, not a real person. Renewing your Indian passport from the UK? Since 1 September 2025 the photo is ICAO style: plain white background, no glasses, face filling most of the frame. The upload is exactly 630 x 810 pixels, a JPEG under 250 KB, and the portal gives you 12 tries.
 description: VFS UK: https://visa.vfsglobal.com/one-pager/india/uk/passport-services/english/
 description: Make yours: picproved.com/nri-passport/gb
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: IndianPassport, PassportRenewal, IndiansInUK, NRI, PassportSeva
 end: picproved.com/nri-passport/gb

@@ -4,7 +4,7 @@ title: Renewing your Nigerian passport in the UK: the photo comes first
 description: Nigerian passport renewal from the UK starts on the NIS portal: verify your NIN, upload the photo (600 x 800 pixels, white background, under 2 MB) and run it through the NIS image compliance check before you pay. Adults renewing can use contactless renewal; under-18s and first passports book biometrics at the High Commission.
 description: Nigeria High Commission London: https://www.nigeriahc.org.uk/requirements-for-e-passport/
 description: Make yours: picproved.com/living/nigerians-in-uk
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage: Mikhail Nilov on Pexels.
 tags: NigeriansInUK, NigerianPassport, BritishNigerian, NIS, passportrenewal, naijainuk
 end: picproved.com/living/nigerians-in-uk

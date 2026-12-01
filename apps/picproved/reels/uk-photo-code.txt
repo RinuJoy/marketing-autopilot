@@ -4,7 +4,7 @@ title: UK passport online: you don't need a photo code
 description: Renewing your UK passport online? A photo code only comes with a booth or shop photo. GOV.UK lets you take the photo on your own phone during the application instead: someone else takes it, plain light background, head, shoulders and upper body, no edits, and don't crop it.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: ukpassport, passportrenewal, passportphoto, moneysavinguk
 end: picproved.com
 endSub: Check your photo before you upload

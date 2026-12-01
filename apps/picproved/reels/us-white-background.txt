@@ -6,7 +6,7 @@ description: The US State Department doesn't accept edited or filtered passport 
 description: US rules: https://travel.state.gov/content/travel/en/passports/how-apply/photos.html
 description: UK rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/us-passport
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 tags: passportphoto, whitebackground, uspassport, ukpassport, passportphotoathome, lifehack
 end: picproved.com/doc/us-passport
 endSub: Background left as taken, every rule checked

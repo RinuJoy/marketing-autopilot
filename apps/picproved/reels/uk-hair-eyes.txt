@@ -5,7 +5,7 @@ title: Hair over your eyes? Why your UK passport photo can come back
 description: GOV.UK says your eyes must be open and visible, with no hair in front of them. You also need a plain expression with your mouth closed, and no shadows on your face. A head covering is only allowed for religious or medical reasons.
 description: Rules: https://www.gov.uk/photos-for-passports
 description: Check yours first: picproved.com/doc/uk-passport-digital
-description: Free while we launch, £5.99 after.
+description: £5.99 per person, paid once.
 description: Footage made with AI.
 tags: ukpassport, passportphoto, passportrenewal, ukpassportphoto, hairtips
 end: picproved.com
