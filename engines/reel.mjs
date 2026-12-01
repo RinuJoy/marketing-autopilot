@@ -23,7 +23,7 @@ import { existsSync, readFileSync, readdirSync, mkdirSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { basename, join } from "node:path";
 import { ffmpegArgs } from "./video.mjs";
-import { outPath } from "../core/util.mjs";
+import { outPath, storeLinks, qrLink } from "../core/util.mjs";
 
 const FPS = 30, W = 1080, H = 1920;
 const READ_RATE = 2.6, VOICE_IN = 0.35, VOICE_OUT = 0.45, FADE = 0.3;
@@ -216,7 +216,7 @@ function sceneHTML(s, i, assets, site) {
   const head = s.text ? `<h1 class="${s.show.type === "title" || s.end ? "big" : ""}">${words(s.text).map((w, j) => `<span data-fx="word" data-at="${(0.05 + j * 0.07).toFixed(2)}">${esc(w)}</span>`).join(" ")}</h1>` : "";
   const sub = s.sub ? `<p class="sub" data-fx="up" data-at="0.45">${esc(s.sub)}</p>` : "";
   if (s.end) return `<section class="scene end" id="s${i}"><div class="logo" data-fx="pop" data-at="0.05">${assets.logo}</div>
-    <h1 class="site" data-fx="up" data-at="0.25">${siteHTML(site)}</h1>${sub}${assets.qr ? `<div class="qr" data-fx="pop" data-at="0.6"><div>${assets.qr}</div><span>Scan to open</span></div>` : ""}</section>`;
+    <h1 class="site" data-fx="up" data-at="0.25">${siteHTML(site)}</h1>${sub}${assets.qr ? `<div class="qr" data-fx="pop" data-at="0.6"><div>${assets.qr}</div><span>Scan to open</span></div>` : ""}${assets.badges?.length ? `<div class="stores" data-fx="up" data-at="0.8">${assets.badges.map(b => `<img class="${b.cls}" src="${b.src}" alt="Get it on ${b.store}">`).join("")}</div>` : ""}</section>`;
   // A scene with a film clip plays it full screen behind the words, darkened at the top and bottom so they read.
   const film = s.frames ? `<div class="film"><img class="frame" alt=""></div>` : "", cls = s.frames ? " has-clip" : "";
   if (s.show.type === "title") return `<section class="scene hook${cls}" id="s${i}">${film}<div class="hookbox">${head}${sub}</div></section>`;
@@ -276,6 +276,8 @@ export function stageHTML(scenes, { theme = "navy", assets, site }) {
   .end { display: flex; flex-direction: column; align-items: center; justify-content: center; padding-bottom: 380px; text-align: center; }
   .end .logo svg { width: 230px; height: 230px; filter: drop-shadow(0 16px 30px rgba(0,0,0,.35)); }
   .end .site { margin-top: 44px; font-size: 84px; }
+  .stores { margin-top: 40px; display: flex; gap: 28px; align-items: center; justify-content: center; }
+  .stores img { height: 108px; }
   .qr { margin-top: 50px; width: 300px; padding: 18px 18px 10px; background: #fff; border-radius: 28px; }
   .qr div { width: 264px; height: 264px; } .qr span { display: block; color: #0b3a26; font-size: 30px; font-weight: 700; }
   .film { position: absolute; top: 0; bottom: 0; left: -90px; right: -90px; overflow: hidden; background: #000; }
@@ -391,7 +393,25 @@ async function assetsFor(app) {
     faces, font: font ? `data:font/woff2;base64,${(await readFile(join(dir, font))).toString("base64")}` : null,
     logo: await svg(join(dir, "logo.svg")),
     qr: (await svg(join(app.dir, "qr-video.svg"))).replace(/width="(\d+)" height="(\d+)"/, 'viewBox="0 0 $1 $2" width="100%" height="100%"'),
+    // Official store badges (Apple's from developer.apple.com, Google's from the Play badge page), shown on the end card
+    // only for the stores app.json says are live.
+    badges: await storeBadges(dir, storeLinks(app.config)),
   };
+}
+
+async function storeBadges(dir, links) {
+  const img = async (f, type) => existsSync(join(dir, f)) ? `data:${type};base64,${(await readFile(join(dir, f))).toString("base64")}` : null;
+  const out = [];
+  if (links.ios) { const src = await img("badge-app-store.svg", "image/svg+xml"); if (src) out.push({ store: "App Store", src, cls: "apple" }); }
+  if (links.android) { const src = await img("badge-google-play.png", "image/png"); if (src) out.push({ store: "Google Play", src, cls: "play" }); }
+  return out;
+}
+
+// Each reel's QR code points at its own end address with utm_campaign=<reel id>, so scans are counted per video.
+async function qrSVG(text) {
+  const QR = createRequire(import.meta.url)("qrcode");
+  const svg = await QR.toString(text, { type: "svg", margin: 0, errorCorrectionLevel: "M", color: { dark: "#0b1d2a", light: "#ffffff" } });
+  return svg.replace("<svg ", '<svg width="100%" height="100%" ');
 }
 
 export async function loadReels(app) {
@@ -425,7 +445,7 @@ export async function run(app, { only, music, voice, clips } = {}) {
         if (got) Object.assign(s, { film: got.at, frames: got.frames });
         else problems.push(`${r.id}: no clip "${s.clip}"${clips ? "" : " (no --clips folder)"}, drawn without it`);
       }
-      const html = stageHTML(scenes, { theme: r.theme, assets, site });
+      const html = stageHTML(scenes, { theme: r.theme, assets: { ...assets, qr: await qrSVG(qrLink(site, r.id)) }, site });
       const page = await (await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 })).newPage();
       // The page asks for /__clip/<scene>/<n>.jpg: the clip's frames, cut out by ffmpeg.
       await page.route("http://reel.local/**", async route => {
@@ -450,7 +470,9 @@ export async function run(app, { only, music, voice, clips } = {}) {
       await page.context().close();
       execFileSync("ffmpeg", ["-v", "error", "-y", "-i", file, "-vf", `fps=1,scale=270:-1,tile=8x${Math.ceil(total / 8)}`, "-frames:v", "1", join(out, r.id + "-sheet.jpg")]);
       const tags = r.tags.map(t => "#" + t).join(" ");
-      await writeFile(join(out, r.id + ".txt"), `Title: ${r.title}\n\nDescription:\n${r.description}\n\n${tags}\n\nLength: ${total} s. ${track ? "Music: " + basename(track) + ". " : ""}${voices.length
+      const stores = storeLinks(app.config), app_ = [stores.ios && "iPhone: " + stores.ios, stores.android && "Android: " + stores.android].filter(Boolean);
+      const description = app_.length && !/apps\.apple\.com|play\.google\.com/.test(r.description) ? r.description + "\nGet the app. " + app_.join(" | ") : r.description;
+      await writeFile(join(out, r.id + ".txt"), `Title: ${r.title}\n\nDescription:\n${description}\n\n${tags}\n\nLength: ${total} s. ${track ? "Music: " + basename(track) + ". " : ""}${voices.length
         ? `AI voiceover (${tool}${r.voice[tool] || r.voice[""] ? " " + (r.voice[tool] || r.voice[""]) : ""}): tick "altered or synthetic content" on YouTube and the AI label on Instagram and TikTok.` : "Silent with captions: add a voice or music in the app when posting."}\n`);
       files.push(file);
       console.log("made", r.id, total + "s");

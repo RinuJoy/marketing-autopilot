@@ -1,14 +1,16 @@
 // Post bank: a post for every item and channel, ordered by season, each with its own tracking link.
 // Writes out/<app>/posts/<channel>.csv (date, time, text, link) ready for a scheduler's bulk upload, and posts.json.
 // It never posts by itself; the scheduler engine does that for channels marked "auto" once switched on.
-import { fill, csv, writeJson, writeText, outPath } from "../core/util.mjs";
+import { fill, csv, writeJson, writeText, outPath, storeLinks } from "../core/util.mjs";
 import { linkFor } from "../core/links.mjs";
 import { seasonOrder } from "./seasons.mjs";
 
 export function render(config, channel, item, campaign) {
   const link = linkFor(config, item, channel.id, campaign);
+  const stores = storeLinks(config);
+  const apps = [stores.ios && `iPhone app: ${stores.ios}`, stores.android && `Android app: ${stores.android}`].filter(Boolean).join("\n");
   const data = {
-    ...item, link, promise: config.promise || "", appName: config.name,
+    ...item, link, apps, promise: config.promise || "", appName: config.name,
     factsList: item.facts.slice(0, 4).map(f => "• " + f).join("\n"),
     sourceUrl: item.sources[0]?.url || "", countryTag: (item.countryName || "").replace(/[^A-Za-z]/g, "").toLowerCase(),
   };
