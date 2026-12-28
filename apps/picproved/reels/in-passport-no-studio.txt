@@ -1,0 +1,34 @@
+# Top-performer remake (28 Dec 2026): niche hooks "passport size photo without going to a studio" (Instagram 1.1M and
+# 948K, Indian audience). Facts from facts-uk-indians.md (Passport Seva upload instructions Nov 2025; ICAO photos only
+# since 1 Sep 2025): 630x810 px JPEG under 250 KB, white background, face 80 to 85%, no glasses, dark top.
+# Indian-origin face (Indian rules).
+title: Indian passport photo at home, no studio needed
+description: No need to go to a studio for your Indian passport photo. Stand by a plain wall in daylight, get someone to take it, and upload it to Picproved. It sets the white background and makes the exact 630 x 810 pixel JPEG under 250 KB that Passport Seva asks for, then checks the face size, glasses and light before you use one of your 12 upload tries.
+description: Make yours: picproved.com/nri-passport/gb
+description: From £5.99 per person. The passport office makes the final decision.
+description: Footage made with AI.
+tags: IndianPassport, passportphoto, NRI, IndiansInUK, passportrenewal, VFS
+end: picproved.com/nri-passport/gb
+endSub: Exact size, checked before you upload
+endSay: Send this to whoever is renewing next.
+voice.kokoro: hf_alpha
+voice.google: en-IN-Chirp3-HD-Aoede
+pronounce: JPEG=jay peg
+---
+show: title
+clip: veo-story-white-wall-man
+text: No studio needed
+sub: Indian passport photo, at home
+say: Your Indian passport photo. No studio needed.
+---
+show: list 1. Plain wall, daylight | 2. Someone else takes it | 3. Dark top, no glasses
+text: Take it at home
+say: Stand by a plain wall in daylight. Get someone else to take it. Wear a dark top, and no glasses.
+---
+show: photo face=47 bg=white size=630x810px mark=tick on=exact
+text: Exact size, done for you
+say: Picproved sets the white background and makes the exact 630 by 810 pixel jay peg.
+---
+show: number value="250" unit="KB or less"
+text: Under the limit
+say: Under 250 KB, checked before you use one of your 12 upload tries.

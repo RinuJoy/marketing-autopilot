@@ -1,0 +1,41 @@
+# Top-performer remake (28 Dec 2026): niche hook "Baby passport photos are not for the weak" (81K views, 44x breakout)
+# and "How to take passport pictures of toddlers" (4.5M) + our baby video feature. Facts from GOV.UK "Photos for
+# passports" (under 1 eyes may be closed; no toys, dummies or hands) and the app's 10 second video capture
+# (baby-app-video.txt). Non-Indian face (UK rules).
+title: Baby passport photos are not for the weak
+description: Baby passport photo, take 37? Film ten seconds instead. Picproved finds the best moments in the video and offers them as photos, then checks the one you pick against the UK rules. Under one, their eyes can be closed. No toys, no dummies and no hands in the shot.
+description: Rules: https://www.gov.uk/photos-for-passports
+description: Baby photo, step by step: picproved.com/baby/uk
+description: From £5.99 per person. The passport office makes the final decision.
+description: Footage: Pexels and made with AI.
+tags: babypassport, ukpassport, newbornpassport, newmum, newdad, parenting, funny
+end: picproved.com/baby/uk
+endSub: Photo, or a 10 second video
+endSay: Send this to someone with a new baby.
+voice.kokoro: bf_emma
+voice.google: en-GB-Chirp3-HD-Leda
+---
+show: title
+clip: stock-toddler
+text: Baby passport photos are not for the weak
+say: Baby passport photos are not for the weak.
+---
+clip: veo-uk-wriggle
+show: title
+text: Take 37
+sub: Wriggling. Yawning. Gone.
+say: Take thirty seven. Wriggling. Yawning. Gone.
+---
+clip: shot-uk-walk-video
+show: clip
+text: Film 10 seconds instead
+say: So stop chasing the shot. Film ten seconds instead.
+---
+clip: shot-uk-walk-pick
+show: clip
+text: It finds the best moment
+say: It finds the best moments in the video, and offers them as photos.
+---
+show: list ✓ Under 1: eyes can be closed | ✗ No toys or dummies | ✗ No hands in the shot
+text: Then it's checked
+say: Then it checks the rules. Under one, eyes can be closed. No toys, no dummies, no hands.

@@ -1,0 +1,33 @@
+# Top-performer remake (28 Dec 2026): niche hook "I Used ChatGPT to Make My Passport Size Photo" (107K, 46x breakout).
+# Honest answer from GOV.UK "Photos for passports": the photo must be unaltered by computer software and a true
+# likeness, plain light background, plain expression. Non-Indian face (UK rules).
+title: Can AI make your passport photo?
+description: AI photo apps redraw your face: smoother skin, new eyes, new hair. GOV.UK says a passport photo must be unaltered by computer software, so an AI-made photo can get your application held up. Use a real photo of you against a plain light wall, then check it. Picproved checks the size, light and your face without redrawing it.
+description: Rules: https://www.gov.uk/photos-for-passports
+description: Check yours: picproved.com/doc/uk-passport
+description: £5.99 per person, paid once.
+tags: ukpassport, passportphoto, ai, chatgpt, passport, travel
+end: picproved.com
+endSub: A real photo, checked
+endSay: Check yours at picproved dot com.
+voice.kokoro: bf_isabella
+voice.google: en-GB-Chirp3-HD-Aoede
+---
+show: title
+clip: stock-selfie
+text: AI made my passport photo?
+sub: UK passport
+say: Thinking of letting AI make your passport photo?
+---
+show: list ✗ Smoother skin | ✗ New eyes, new hair | ✗ Not really you
+text: AI redraws your face
+say: AI redraws your face. Smoother skin, new eyes, new hair. It's not really you any more.
+---
+clip: runway-letterbox
+show: list ✗ Made or edited by AI | ✓ Unaltered, a true likeness
+text: The rule
+say: GOV.UK says the photo must be unaltered by computer software.
+---
+show: photo face=33 bg=light size=35x45mm mark=tick on=real
+text: Use a real photo
+say: So use a real photo, against a plain light wall. Then check it before you send it.

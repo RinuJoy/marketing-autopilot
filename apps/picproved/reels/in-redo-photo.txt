@@ -1,0 +1,41 @@
+# Top-performer remake (28 Dec 2026): niche hook "I HAD TO REDO MY PASSPORT PHOTOS" (65.9K) + our most viewed Short
+# ("Indian passport renewal in the UK: why your photo won't upload", 1,445 views). Facts from facts-uk-indians.md
+# (Passport Seva upload instructions Nov 2025): 630x810 px JPEG under 250 KB, white, face 80 to 85%, no glasses,
+# 12 upload attempts. Indian-origin face (Indian rules).
+title: I had to redo my Indian passport photo three times
+description: Three upload tries gone on an Indian passport renewal from the UK. Try 1: the photo was 600 x 600. Try 2: the file was over 250 KB. Try 3: glasses. The portal wants exactly 630 x 810 pixels, a JPEG under 250 KB, white background, face filling 80 to 85% of the frame, and no glasses, and it only allows 12 tries. Check it first.
+description: Make yours: picproved.com/nri-passport/gb
+description: From £5.99 per person. The passport office makes the final decision.
+description: Footage: Pexels and made with AI.
+tags: IndianPassport, IndiansInUK, passportrenewal, VFS, NRI, passportphoto
+end: picproved.com/nri-passport/gb
+endSub: Checked before you upload
+endSay: Send this to whoever is renewing next.
+voice.kokoro: hm_omega
+voice.google: en-IN-Chirp3-HD-Charon
+pronounce: JPEG=jay peg
+---
+show: title
+clip: stock-laptop-in
+clipFrom: 8
+text: I had to redo my passport photo. 3 times.
+sub: Indian passport, from the UK
+say: I had to redo my Indian passport photo. Three times.
+---
+show: photo face=47 bg=white size=600x600px mark=cross on=square label="Try 1"
+text: Try 1: wrong size
+say: Try one. Square, six hundred by six hundred. Rejected.
+---
+clip: runway-upload-failed
+show: title
+text: Try 2: file too big
+sub: Over 250 KB
+say: Try two. The file was over 250 KB.
+---
+show: compare face=47 bg=white,white mark=cross,tick Try 3: glasses | No glasses
+text: Try 3: glasses
+say: Try three. Glasses. Not allowed any more.
+---
+show: list ✓ 630 × 810 pixels | ✓ JPEG under 250 KB | ✓ White, no glasses
+text: Check it first
+say: It must be 630 by 810, a jay peg under 250 KB, white, no glasses. You only get 12 tries, so check it first.
