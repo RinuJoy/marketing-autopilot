@@ -1,0 +1,35 @@
+# Top-performer remake (28 Dec 2026): niche hooks "Why You Can't Smile in Passport Photos" (23K) and "Why are passport
+# photos always so awkward??" (1.3M). Facts from GOV.UK "Photos for passports": plain expression, mouth closed;
+# children under 6 don't have to keep a plain expression. The face-matching reason is the ICAO / e-gate rationale,
+# phrased softly. Non-Indian face (UK rules).
+title: Why can't you smile in a passport photo?
+description: Why no smiling? Your passport photo is matched against your face by computers, such as at e-gates, and a plain face with your mouth closed matches best, so GOV.UK asks for one. Children under six don't have to keep a plain expression. Picproved checks your expression, eyes and mouth before you send the photo.
+description: Rules: https://www.gov.uk/photos-for-passports
+description: Check yours: picproved.com/doc/uk-passport
+description: £5.99 per person, paid once.
+tags: ukpassport, passportphoto, passport, travel, funfacts, didyouknow
+end: picproved.com
+endSub: Checked before you send it
+endSay: Check yours at picproved dot com.
+voice.kokoro: bf_emma
+voice.google: en-GB-Chirp3-HD-Kore
+---
+show: title
+clip: stock-instant-photos-face
+text: Why can't you smile?
+sub: In a passport photo
+say: Why can't you smile in a passport photo?
+---
+show: list ✗ Big smile | ✗ Mouth open | ✓ Plain face, mouth closed
+text: It's not about looking nice
+say: It's not about looking nice. A computer has to match the photo to your face.
+---
+clip: clip-1-airport
+show: title
+text: E-gates match your face
+sub: A plain face matches best
+say: At e-gates, a plain face with your mouth closed matches best. So that's the rule.
+---
+show: list ✓ Mouth closed | ✓ Eyes open, no hair over them | ✓ Under 6: any expression
+text: The rule
+say: Mouth closed, eyes open, no hair over them. Under sixes can pull any face they like.
