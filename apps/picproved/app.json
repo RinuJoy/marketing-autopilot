@@ -17,13 +17,13 @@
  "channels": [
   { "id": "youtube", "kind": "youtube", "auto": true, "perDay": 1, "time": "17:00",
     "title": "{title}: size and rules in 20 seconds", "maxTitle": 100,
-    "text": "{summary}\n\n{factsList}\n\nMake yours on your phone: {link}\n{apps}\n\nOfficial rules: {sourceUrl}\n\n{promise}\n#passportphoto #visaphoto #shorts" },
+    "text": "{title}: size and rules, with live camera guidance and checks on your phone. Your photo stays on your device.\n\n{factsList}\n\nMake yours on your phone: {link}\n{apps}\n\nRules from: {sourceUrl}\n\nNo ads. No subscription. Pay once per person: £5.99 in the UK, local prices elsewhere.\n#passportphoto #idphoto #shorts" },
   { "id": "facebook", "kind": "facebook", "auto": false, "perDay": 1, "time": "12:00",
-    "text": "{title}\n\n{factsList}\n\nCheck and make yours on your phone: {link}\n{apps}\n{promise}" },
+    "text": "{title}\n\n{factsList}\n\nCheck and make yours on your phone: {link}\n{apps}\nNo ads. No subscription. Pay once per person: £5.99 in the UK, local prices elsewhere." },
   { "id": "instagram", "kind": "instagram", "auto": false, "perDay": 1, "time": "18:00",
-    "text": "{title} ✅\n\n{factsList}\n\nLink in bio. App on iPhone and Android: search Picproved. {promise}\n#passportphoto #visaphoto #{countryTag}" },
+    "text": "{title} ✅\n\n{factsList}\n\nLink in bio. App on iPhone and Android: search Picproved. No ads. No subscription. Pay once per person: £5.99 in the UK, local prices elsewhere.\n#passportphoto #idphoto #{countryTag}" },
   { "id": "threads", "kind": "threads", "auto": false, "perDay": 1, "time": "09:00", "max": 500,
-    "text": "{summary} {link}" },
+    "text": "{title}: {facts.0}. {facts.1}. Live camera guidance and checks on your phone; your photo stays on your device. {link}" },
   { "id": "bluesky", "kind": "bluesky", "auto": true, "perDay": 1, "time": "09:30", "max": 300,
     "text": "{title}: {facts.0}. Make one on your phone: {link}" }
  ],
